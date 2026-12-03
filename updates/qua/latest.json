@@ -1,0 +1,15 @@
+{
+  "version": "0.1.4",
+  "notes": "Marca do ambiente na barra, atualização automática e secção de assinatura.",
+  "pub_date": "2026-12-03T16:55:41Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/rafynha/passdraft-releases/releases/download/v0.1.4-qua/PassDraft_0.1.4-qua_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTEk5cllkM2lwakpla1NBUllYZmVzNFhTM3Juc0ZKM3BzRC9saEluUnVaR0RtcmhzRnZaRXpvWTdyUmlFSXZKL0p4TVVLVGVwR3NXbTAxY2JmeUVqaEJrQU5XT3RBMFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2NjI0CWZpbGU6UGFzc0RyYWZ0XzAuMS40LXF1YV94NjQtc2V0dXAuZXhlCnQ0cG4ybTBLZWU0NVo2cmh0MW5zVnJSL0RiZzZoSDQ4WkVsM3kvQ2FhbGZEbG54VGJEMW80dTJlMnREYUI2ejFWVlBDbThtUkdqUjBSQTZZbU1TN0RBPT0K"
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/rafynha/passdraft-releases/releases/download/v0.1.4-qua/PassDraft_0.1.4-qua_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTEk5cllkM2lwakpUQ3czVWY5eTZHaDNZTG9YWDVibGVNdTlxckRrZzhHeFVEbzgvTE5HVGhOUnZIeDJnSkIxM2drdkJma3YyeHNCSm5Bb0NPYVNIZWJ6dGxPWVJKQ2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2Nzk5CWZpbGU6UGFzc0RyYWZ0XzAuMS40LXF1YV9hbWQ2NC5BcHBJbWFnZQp0YWo5OUxzZmVWVTRUQ1hLQ1BUUkVsSFhseWFETzdvMFhaaVZxWUNQaVRKTmpwV0hKYmUxOFRXUDh4R0J3Mm53RHJBNXovcnI0dEZjcXU1LytDN2ZEQT09Cg=="
+    }
+  }
+}
