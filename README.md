@@ -1,26 +1,27 @@
 # PassDraft by KoreLabs
 
-Downloads da prévia QUA. Este repositório distribui somente aplicações; o código-fonte do ecossistema KoreDraft permanece privado.
+Cofre pessoal para senhas, tokens e acessos SSH. Este repositório distribui somente aplicações; o código-fonte do
+ecossistema KoreDraft permanece privado. Página do produto: https://koredraft.com/produtos/passdraft/
 
-Esta versão liga-se ao ambiente de validação QUA, não a produção. É uma versão de testes: não guarde nela segredos reais.
+Está em fase inicial e ainda não passou por uma revisão de segurança independente. Guarde uma cópia cifrada à parte.
 
 ## Windows x64
 
 Extraia o ZIP antes de executar. Requer Windows 10/11 e Microsoft Edge WebView2 Runtime. Cada ZIP traz `README.txt`, o
-programa e `SHA256SUMS.txt`. Assinatura autoassinada de desenvolvimento: o Windows pode mostrar avisos.
+programa e `SHA256SUMS.txt`. Assinatura autoassinada: o Windows pode mostrar avisos.
 
-- `PassDraft_0.1.6-qua_windows-x64_installer.zip` — SHA-256 `a8ff2e6e7e5511a5a747bd2a8f07bda8eb3aef175229bbe1f7d1e555690838a8`
-- `PassDraft_0.1.6-qua_windows-x64_portable.zip` — SHA-256 `dcb07b69e48c4066ac59e4dd4554208f8cf9dcd39e6d7fdf5a46aea9be12345e`
+- `PassDraft_0.1.7_windows-x64_installer.zip` — SHA-256 `b28525cd79694f6a76655eb8eb41e7011c80c98c103baeca41ce178ecb12abdd`
+- `PassDraft_0.1.7_windows-x64_portable.zip` — SHA-256 `ca972bb33118cabed61bda2c0d4222b35705e44e85b412c62c10bcf8672c1f46`
 
 ## Linux x64
 
 Pacote para Debian 12 ou derivadas compatíveis, e AppImage portátil (`chmod +x` e abrir). Sem assinatura.
 Para continuar com a sessão iniciada é preciso um cofre de senhas do sistema (Secret Service) desbloqueado.
 
-- `PassDraft_0.1.6-qua_amd64.deb` — SHA-256 `49e010e976652b78533e4c929ad1c77d37c3e37fca65aab29ffa0f111e3fe086`
-- `PassDraft_0.1.6-qua_amd64.AppImage` — SHA-256 `833f7ad655e993b72ea3cad337b451d87638138a5fdd086b733e977eb63db81f`
+- `PassDraft_0.1.7_amd64.deb` — SHA-256 `632529976babe081a2246c6f618c97b5ee603081d05f54b8fa9859e4e4c1ea18`
+- `PassDraft_0.1.7_amd64.AppImage` — SHA-256 `e44cecb068758d8fb20b2c34905f63e93eb1a74af0b65eacf88268e857945bac`
 
 ## Atualizações
 
-A instalação Windows e o AppImage avisam quando há versão nova e atualizam-se com pacotes assinados
-(`updates/qua/latest.json`). O ZIP portátil e o `.deb` continuam manuais.
+A instalação Windows e o AppImage avisam quando há versão nova e atualizam-se com pacotes assinados. O ZIP portátil
+e o `.deb` continuam manuais. As pré-versões com o sufixo `-qua` ligam-se ao ambiente de testes.
