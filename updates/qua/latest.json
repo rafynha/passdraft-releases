@@ -1,15 +1,15 @@
 {
-  "version": "0.1.5",
-  "notes": "Menu de ajuda completo: documentação, feedback, sobre a versão, termos e privacidade.",
-  "pub_date": "2026-12-03T17:26:54Z",
+  "version": "0.1.6",
+  "notes": "Termos do PassDraft no menu e na janela Sobre; criar conta pede a aceitação dos termos e da privacidade.",
+  "pub_date": "2026-12-03T21:21:46Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/rafynha/passdraft-releases/releases/download/v0.1.5-qua/PassDraft_0.1.5-qua_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTEk5cllkM2lwakhyWXgzYzcybTBTZVZPbVhvdGZ3WFZZUzJPUlRiTVl4VEE4ZDlMVTNnMTdZUWdOb0FJZDhQTUZpU0xEUUpMYkpRWGt2NXFySXg0NTNlNzZrcnlwMVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4NTIwCWZpbGU6UGFzc0RyYWZ0XzAuMS41LXF1YV94NjQtc2V0dXAuZXhlCmlnU3FLRW9mRzZTbjVLYVJQYThCQlEwSUIxaGRGZU9qdW1md0luN3VCbmRGbTdkTkxhbk1SZi9RS3VvVFJIS3l2N1BheGJpVWNQMGtBL1FkZ2xwNUNBPT0K"
+      "url": "https://github.com/rafynha/passdraft-releases/releases/download/v0.1.6-qua/PassDraft_0.1.6-qua_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTEk5cllkM2lwakVKWVNVS0FGdGtNMUE4Q3FnelB3aFJPWVlSSEtWQ1ZkTHRWT1NyOUZqcGkzM0dyWW9oMHBtV2NxeFVXOFJrakgwUFUyNThNTUtQNUZsMk9GbHZ2RGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzMyNjEzCWZpbGU6UGFzc0RyYWZ0XzAuMS42LXF1YV94NjQtc2V0dXAuZXhlCjlidTRBNE9PN0M2UW9Pa2x0bXJaQTRUeGtqSWxEcUdrOEl0cVg2Q3Roa2V6amgzZ2J0UU1VaUpOdG9xa2RXZ2taQmF4S2RoWExMV0kvNlVJbndKMkFRPT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/rafynha/passdraft-releases/releases/download/v0.1.5-qua/PassDraft_0.1.5-qua_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTEk5cllkM2lwakUwSTBZY0ozV0xEUGdhUUdHeHF4MDQ1a1poMy95REMvbFU0YlZvcjJRMnZFczRMcEo0SHROVU55RmMvYlNtVDhsZXk2OUNaelYyTG9ZWktyc1M0NlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4NjgyCWZpbGU6UGFzc0RyYWZ0XzAuMS41LXF1YV9hbWQ2NC5BcHBJbWFnZQo3VDdRcEZxVmJycG9SN2dsbGVRSzFYWCt3Zys2cmpjd1R3ZVNyWThRaFcxQTJZWDhCUVN4VE4yb3IzZDZKblZ3N0pLZ240VEtrUVFYUXZXT1lhNm9Ddz09Cg=="
+      "url": "https://github.com/rafynha/passdraft-releases/releases/download/v0.1.6-qua/PassDraft_0.1.6-qua_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTEk5cllkM2lwak9VLzZISU1EZ0xQYlprcEM4U1ltbU1DZHllVjZOeTdBcWU0cnl4dS91ang1TEdZaWllajhmckkyMjFGRTA4ZmVHOU9oTWkwNUE0LzlieFVjL1M4SGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzMyNzc4CWZpbGU6UGFzc0RyYWZ0XzAuMS42LXF1YV9hbWQ2NC5BcHBJbWFnZQpPcjI2amJWakVZQ2dlbWZSVGhON0ZXK211Wnh2MjBlRUZ6dk5DV2xWQm05SUkrbWZjWVlQdzNYL2pCVm5vdGJtU3ZveWowMnV0OFBBaU9wWVRxSTlBZz09Cg=="
     }
   }
 }
