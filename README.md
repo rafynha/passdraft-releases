@@ -28,10 +28,10 @@ e o `.deb` continuam manuais. As pré-versões com o sufixo `-qua` ligam-se ao a
 
 ## Prévia QUA (ambiente de testes)
 
-PassDraft 0.1.8-qua liga-se ao ambiente de validação QUA, não a produção: não guarde nela segredos reais. Partilha o perfil do
+PassDraft 0.1.9-qua liga-se ao ambiente de validação QUA, não a produção: não guarde nela segredos reais. Partilha o perfil do
 computador com a versão de produção.
 
-- `PassDraft_0.1.8-qua_windows-x64_installer.zip` — SHA-256 `dfd16efb7c9769e34d38b5d2d0981dcca008041ff5aa8bde73107e966f632de8`
-- `PassDraft_0.1.8-qua_windows-x64_portable.zip` — SHA-256 `7c822dacbc18eb9c071f3e1325b243dc08b91bddc8f62f8cb9fa6008757dd2e0`
-- `PassDraft_0.1.8-qua_amd64.deb` — SHA-256 `3dbcd80d186284880f26c5446659b5c7469f5b269cbaaf5d0cf9d402cd48c538`
-- `PassDraft_0.1.8-qua_amd64.AppImage` — SHA-256 `f96db35e272b83e1babde6f9401ac5d51281326db4cb093a33e8a94063297b3f`
+- `PassDraft_0.1.9-qua_windows-x64_installer.zip` — SHA-256 `194dc077bb9377ca6fe2e69f40958c71e7b9dfe4bad94055b565a63bfd9f8e35`
+- `PassDraft_0.1.9-qua_windows-x64_portable.zip` — SHA-256 `b514d2360d557488fcb21b54d1ff3a507b03be97422ab8ac28ba1f1798ca4551`
+- `PassDraft_0.1.9-qua_amd64.deb` — SHA-256 `da09f7ef1c341108e1b7a64056aa1ca65256b06a74eba0ce5cfdd5a94becb9a7`
+- `PassDraft_0.1.9-qua_amd64.AppImage` — SHA-256 `9b9cd28d70d0f026c6cc96526500a956d6143316061b7f80a60d5360202f5a02`
