@@ -10,16 +10,16 @@ Está em fase inicial e ainda não passou por uma revisão de segurança indepen
 Extraia o ZIP antes de executar. Requer Windows 10/11 e Microsoft Edge WebView2 Runtime. Cada ZIP traz `README.txt`, o
 programa e `SHA256SUMS.txt`. Assinatura autoassinada: o Windows pode mostrar avisos.
 
-- `PassDraft_0.1.8_windows-x64_installer.zip` — SHA-256 `082f4a93cc2e891b82a1913285a63a4c53c73386b1d925cfc19b667efa65055b`
-- `PassDraft_0.1.8_windows-x64_portable.zip` — SHA-256 `fd76a094159c99c64ecc67e23202d7816fd2bf12779513cb675a8dbfa50201e8`
+- `PassDraft_0.1.9_windows-x64_installer.zip` — SHA-256 `665d4e54cbd7b9d8019d1a05fd12f392bae242bc83054209b2f829edb533d7b5`
+- `PassDraft_0.1.9_windows-x64_portable.zip` — SHA-256 `5891f88b66c31ce8af1c0fe44f2dedd423506f99ed341bc2d52ed7dc7291e0f5`
 
 ## Linux x64
 
 Pacote para Debian 12 ou derivadas compatíveis, e AppImage portátil (`chmod +x` e abrir). Sem assinatura.
 Para continuar com a sessão iniciada é preciso um cofre de senhas do sistema (Secret Service) desbloqueado.
 
-- `PassDraft_0.1.8_amd64.deb` — SHA-256 `58b8c8ec7f3f1a5c63fbf2ef0714059df0d60a4ff508cef604e3d582de264bbf`
-- `PassDraft_0.1.8_amd64.AppImage` — SHA-256 `f13cae9508d237285e685fb535e3d15efecfd0557698ee7e9aedeedf84410477`
+- `PassDraft_0.1.9_amd64.deb` — SHA-256 `f6b6d2cc9a936e33dadff819b237101290dcfda4ee95a715490d5a510c1be745`
+- `PassDraft_0.1.9_amd64.AppImage` — SHA-256 `3aaae21230d0e63327c080743b98e889b07cb370218bfb3417dae4932b8c9de7`
 
 ## Atualizações
 
